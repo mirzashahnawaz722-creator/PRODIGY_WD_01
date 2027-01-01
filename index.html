@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NovaPulse Digital Agency — We help businesses transform their ideas into powerful digital experiences through creative design, modern technology, and innovative strategies.">
+  <title>NovaPulse | Creative Digital Agency</title>
+
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========================
+       FIXED INTERACTIVE NAVBAR
+       ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Company Logo -->
+      <a href="#home" class="nav-logo" aria-label="NovaPulse Home">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="9" fill="url(#logoGrad)"/>
+            <path d="M9 22V10L16 17.5L23 10V22" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#2563EB"/>
+                <stop offset="1" stop-color="#8B5CF6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Nova<span class="logo-accent">Pulse</span></span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================
+         HERO SECTION
+         ======================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <span class="glow glow-1"></span>
+        <span class="glow glow-2"></span>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <span class="hero-eyebrow">CREATIVE DIGITAL SOLUTIONS</span>
+          <h1 class="hero-title">
+            Build Your <span class="gradient-text">Digital Future</span> With Innovative Solutions
+          </h1>
+          <p class="hero-description">
+            We help businesses transform their ideas into powerful digital experiences through creative design, modern technology, and innovative strategies.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary btn-lg">
+              Explore Our Services
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline-light btn-lg">Get In Touch</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-badges">
+              <span class="trust-item"><strong>150+</strong> Happy Clients</span>
+              <span class="trust-divider" aria-hidden="true"></span>
+              <span class="trust-item"><strong>200+</strong> Projects Delivered</span>
+              <span class="trust-divider" aria-hidden="true"></span>
+              <span class="trust-item"><strong>5+</strong> Years Excellence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-wrapper float-animation">
+            <img src="assets/images/hero-3d.jpg" alt="Abstract 3D technology illustration representing creative digital solutions" class="hero-image">
+            <div class="floating-card card-top">
+              <span class="fc-icon fc-blue" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+              </span>
+              <div>
+                <p class="fc-label">Growth Rate</p>
+                <p class="fc-value">+184%</p>
+              </div>
+            </div>
+            <div class="floating-card card-bottom">
+              <span class="fc-icon fc-purple" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </span>
+              <div>
+                <p class="fc-label">Client Rating</p>
+                <p class="fc-value">4.9 / 5.0</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle scroll indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="mouse">
+          <span class="wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ========================
+         ABOUT SECTION
+         ======================== -->
+    <section class="section about" id="about">
+      <div class="container about-container">
+        <div class="about-media reveal">
+          <div class="about-image-frame">
+            <img src="assets/images/about-agency.jpg" alt="Creative digital agency team collaborating in a modern studio" class="about-image" loading="lazy">
+            <div class="experience-badge">
+              <span class="exp-number">5+</span>
+              <span class="exp-text">Years of Digital Innovation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-tag">ABOUT US</span>
+          <h2 class="section-title">Who We Are</h2>
+          <p class="section-description">
+            We are a passionate team of creative designers and developers dedicated to building modern digital experiences that help businesses grow. From ambitious startups to established enterprises, we blend strategy, aesthetics, and engineering to craft products that stand out.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2v.3h6v-.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"></path></svg>
+              </div>
+              <div>
+                <h3>Creative Thinking</h3>
+                <p>Fresh, human-centered ideas tailored to elevate your brand identity.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <div>
+                <h3>Modern Technology</h3>
+                <p>Clean, scalable architecture built with cutting-edge web and mobile tools.</p>
+              </div>
+            </div>
+
+            <div class="highlight-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              </div>
+              <div>
+                <h3>Customer Satisfaction</h3>
+                <p>Dedicated collaboration and transparent delivery from concept to launch.</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="#services" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         SERVICES SECTION
+         ======================== -->
+    <section class="section services bg-light" id="services">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">WHAT WE DO</span>
+          <h2 class="section-title">Our Services</h2>
+          <p class="section-subtitle">
+            Comprehensive digital solutions designed to accelerate growth, strengthen engagement, and future-proof your business.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>Modern and responsive website development with custom solutions tailored for fast-growing businesses.</p>
+            <ul class="service-list">
+              <li>Modern &amp; responsive builds</li>
+              <li>Custom business solutions</li>
+            </ul>
+            <a href="#contact" class="service-link">Start a project <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>Beautiful user interfaces paired with intuitive, user-friendly experiences that delight and convert.</p>
+            <ul class="service-list">
+              <li>Beautiful user interfaces</li>
+              <li>User-friendly experiences</li>
+            </ul>
+            <a href="#contact" class="service-link">Start a project <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+            </div>
+            <h3>Digital Marketing</h3>
+            <p>Data-driven online brand promotion, SEO optimization, and digital growth strategies that deliver ROI.</p>
+            <ul class="service-list">
+              <li>Online brand promotion</li>
+              <li>SEO &amp; growth strategies</li>
+            </ul>
+            <a href="#contact" class="service-link">Start a project <span aria-hidden="true">&rarr;</span></a>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            </div>
+            <h3>App Development</h3>
+            <p>Modern mobile applications engineered with clean architecture for scalable, high-performance experiences.</p>
+            <ul class="service-list">
+              <li>Modern mobile applications</li>
+              <li>Scalable app solutions</li>
+            </ul>
+            <a href="#contact" class="service-link">Start a project <span aria-hidden="true">&rarr;</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         PORTFOLIO SECTION
+         ======================== -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">OUR WORK</span>
+          <h2 class="section-title">Our Recent Projects</h2>
+          <p class="section-subtitle">
+            Explore a curated selection of web and mobile products crafted for ambitious brands around the world.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Project 1 -->
+          <article class="portfolio-card reveal">
+            <div class="portfolio-image-wrap">
+              <img src="assets/images/portfolio-business.jpg" alt="Business Website project mockup" loading="lazy">
+              <span class="portfolio-category">Web Design</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>Business Website</h3>
+              <p>A sleek corporate SaaS platform engineered for high conversion, clarity, and effortless scalability.</p>
+              <a href="#contact" class="btn btn-outline-dark btn-sm">View Project</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="portfolio-card reveal">
+            <div class="portfolio-image-wrap">
+              <img src="assets/images/portfolio-ecommerce.jpg" alt="E-commerce Website project mockup" loading="lazy">
+              <span class="portfolio-category">E-Commerce</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>E-commerce Website</h3>
+              <p>A luxury digital storefront featuring seamless product discovery, fast checkout, and responsive grids.</p>
+              <a href="#contact" class="btn btn-outline-dark btn-sm">View Project</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="portfolio-card reveal">
+            <div class="portfolio-image-wrap">
+              <img src="assets/images/portfolio-mobile.jpg" alt="Mobile Application project mockup" loading="lazy">
+              <span class="portfolio-category">Mobile App</span>
+            </div>
+            <div class="portfolio-body">
+              <h3>Mobile Application</h3>
+              <p>An intuitive fintech and productivity app delivering real-time insights with fluid native interactions.</p>
+              <a href="#contact" class="btn btn-outline-dark btn-sm">View Project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         WHY CHOOSE US SECTION
+         ======================== -->
+    <section class="section why-us bg-light" id="why-us">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">WHY NOVAPULSE</span>
+          <h2 class="section-title">Why Choose Us</h2>
+          <p class="section-subtitle">
+            We combine deep technical expertise with a collaborative approach to deliver results that matter.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Experienced Professionals</h3>
+            <p>Senior designers, engineers, and strategists dedicated to every detail of your project.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            </div>
+            <h3>Creative Solutions</h3>
+            <p>Bespoke digital strategies crafted to solve real business challenges with originality.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <h3>On-Time Delivery</h3>
+            <p>Disciplined agile sprints and clear milestones ensure launches stay right on schedule.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>Responsive post-launch maintenance and round-the-clock assistance whenever you need us.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         STATISTICS SECTION
+         ======================== -->
+    <section class="section stats" id="stats" aria-label="Company Statistics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <h3 class="stat-number" data-target="150" data-suffix="+">0</h3>
+            <p class="stat-label">Happy Clients</p>
+          </div>
+          <div class="stat-item reveal">
+            <h3 class="stat-number" data-target="200" data-suffix="+">0</h3>
+            <p class="stat-label">Projects Completed</p>
+          </div>
+          <div class="stat-item reveal">
+            <h3 class="stat-number" data-target="5" data-suffix="+">0</h3>
+            <p class="stat-label">Years Experience</p>
+          </div>
+          <div class="stat-item reveal">
+            <h3 class="stat-number" data-target="25" data-suffix="+">0</h3>
+            <p class="stat-label">Team Members</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         TESTIMONIALS SECTION
+         ======================== -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">CLIENT STORIES</span>
+          <h2 class="section-title">What Our Clients Say</h2>
+          <p class="section-subtitle">
+            Trusted by founders, product leaders, and marketing teams across the globe.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <p class="testimonial-text">
+              "NovaPulse completely transformed our online presence. Their attention to design detail and smooth interactive experience boosted our lead conversions within weeks."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-blue" aria-hidden="true">SC</div>
+              <div>
+                <h4>Sarah Chen</h4>
+                <span>Founder &amp; CEO, BrightScale</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <p class="testimonial-text">
+              "Working with their engineering and UI/UX team was effortless. They delivered our e-commerce platform ahead of schedule and it looks stunning on every device."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-purple" aria-hidden="true">DM</div>
+              <div>
+                <h4>David Morales</h4>
+                <span>VP of Product, Lumina Goods</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="testimonial-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <p class="testimonial-text">
+              "From initial wireframes to the final mobile app launch, NovaPulse brought creativity, speed, and genuine strategic partnership to our team."
+            </p>
+            <div class="testimonial-author">
+              <div class="author-avatar avatar-navy" aria-hidden="true">AP</div>
+              <div>
+                <h4>Ananya Patel</h4>
+                <span>Director of Marketing, FinFlow</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================
+         CALL TO ACTION SECTION
+         ======================== -->
+    <section class="cta-section" id="cta">
+      <div class="container cta-container reveal">
+        <h2 class="cta-title">Ready to Build Something Amazing?</h2>
+        <p class="cta-description">
+          Let's work together to turn your ideas into reality.
+        </p>
+        <a href="#contact" class="btn btn-light btn-lg cta-btn">
+          Start Your Project
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================
+         CONTACT SECTION
+         ======================== -->
+    <section class="section contact bg-light" id="contact">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">CONTACT US</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">
+            Have a project in mind? Send us a message and our team will respond within 24 hours.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Panel -->
+          <div class="contact-info reveal">
+            <h3>Let's talk about your next big idea</h3>
+            <p class="contact-intro">
+              Whether you need a custom website, a brand refresh, or a full-scale mobile application, we're here to help you succeed.
+            </p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </span>
+                <div>
+                  <span class="info-label">Email</span>
+                  <a href="mailto:hello@novapulse.agency">hello@novapulse.agency</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </span>
+                <div>
+                  <span class="info-label">Phone</span>
+                  <a href="tel:+15552348910">+1 (555) 234-8910</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </span>
+                <div>
+                  <span class="info-label">Office</span>
+                  <p>420 Innovation Drive, Suite 500<br>San Francisco, CA 94105</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="social-links" aria-label="Social Media Links">
+              <a href="#contact" class="social-icon" aria-label="Twitter">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+              </a>
+              <a href="#contact" class="social-icon" aria-label="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              </a>
+              <a href="#contact" class="social-icon" aria-label="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <a href="#contact" class="social-icon" aria-label="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap reveal">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName">Full Name <span class="required">*</span></label>
+                  <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                  <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address <span class="required">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                  <span class="error-message" id="emailError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span class="required">*</span></label>
+                <input type="text" id="subject" name="subject" placeholder="Website Redesign Project" required>
+                <span class="error-message" id="subjectError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message <span class="required">*</span></label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us about your project goals and timeline..." required></textarea>
+                <span class="error-message" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block">Submit Message</button>
+
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <span>Thank you! Your message has been sent successfully. We'll be in touch soon.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================
+       FOOTER SECTION
+       ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo" aria-label="NovaPulse Home">
+            <span class="logo-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="32" height="32" rx="9" fill="url(#footerLogoGrad)"/>
+                <path d="M9 22V10L16 17.5L23 10V22" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <defs>
+                  <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#2563EB"/>
+                    <stop offset="1" stop-color="#8B5CF6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="logo-text">Nova<span class="logo-accent">Pulse</span></span>
+          </a>
+          <p class="footer-desc">
+            A creative digital agency crafting high-performing websites, intuitive interfaces, and scalable apps for modern brands.
+          </p>
+          <div class="social-links footer-socials" aria-label="Footer Social Links">
+            <a href="#home" class="social-icon" aria-label="Twitter">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+            </a>
+            <a href="#home" class="social-icon" aria-label="LinkedIn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="#home" class="social-icon" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="#home" class="social-icon" aria-label="GitHub">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Digital Marketing</a></li>
+            <li><a href="#services">App Development</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p class="footer-note">Subscribe to receive our latest design insights and agency updates.</p>
+          <a href="#contact" class="btn btn-primary btn-sm">Get In Touch</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2027 Digital Agency. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
